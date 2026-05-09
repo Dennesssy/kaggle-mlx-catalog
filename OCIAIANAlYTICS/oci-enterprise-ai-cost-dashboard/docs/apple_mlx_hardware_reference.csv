@@ -1,0 +1,3 @@
+hardware_id,display_name,cpu_cores,unified_memory_gb,amortized_hourly_cost,notes
+apple-macbook-pro-m4-max,Apple MacBook Pro M4 Max,16,64,0.42,Modeled developer workstation amortization
+apple-mac-studio-m3-ultra,Apple Mac Studio M3 Ultra,32,192,0.78,Modeled local studio amortization

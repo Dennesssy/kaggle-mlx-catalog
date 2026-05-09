@@ -1,0 +1,14 @@
+region_id,provider_id,region_code,display_name,geography,residency_tier,price_multiplier,latency_tier
+AWS::us-east-1,AWS,us-east-1,US East (N. Virginia),North America,premium,1.0,low
+AWS::us-west-2,AWS,us-west-2,US West (Oregon),North America,premium,1.06,medium
+AWS::eu-central-1,AWS,eu-central-1,EU (Frankfurt),Europe,premium,1.14,medium
+Azure::eastus,Azure,eastus,East US,North America,premium,1.02,low
+Azure::westus3,Azure,westus3,West US 3,North America,premium,1.08,medium
+Azure::westeurope,Azure,westeurope,West Europe,Europe,premium,1.15,medium
+GCP::us-central1,GCP,us-central1,US Central 1,North America,premium,1.0,low
+GCP::us-west4,GCP,us-west4,US West 4,North America,premium,1.07,medium
+GCP::europe-west4,GCP,europe-west4,Europe West 4,Europe,premium,1.13,medium
+OCI::us-phoenix-1,OCI,us-phoenix-1,US West (Phoenix),North America,premium,0.93,low
+OCI::us-ashburn-1,OCI,us-ashburn-1,US East (Ashburn),North America,premium,0.95,low
+OCI::eu-frankfurt-1,OCI,eu-frankfurt-1,EU Central (Frankfurt),Europe,premium,1.05,medium
+Local::local-studio-1,Local,local-studio-1,Local Studio,On Prem,device,1.0,lowest

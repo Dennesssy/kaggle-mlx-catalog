@@ -1,0 +1,6 @@
+workload_id,persona,request_shape,prompt_tokens,completion_tokens,requests_per_day,concurrency_target,sla_target_ms,monthly_request_pattern,privacy_tier,region_constraint,budget_envelope_monthly,baseline_destination
+support-copilot,Enterprise Support Copilot,chat,1800,650,45000,180,1800,weekday-heavy,restricted,single-region-us,90000,hosted-api
+code-copilot,Developer Copilot,completion,2600,500,18000,90,1500,weekdays-office-hours,strict,us-or-eu,65000,hosted-api
+batch-summarization,Backoffice Batch Summaries,batch,6000,900,120000,32,12000,end-of-month-peaks,internal,flexible,120000,hosted-api
+voice-agent,Real-time Voice Agent,realtime,1200,180,220000,320,800,always-on,restricted,single-region-us,150000,hosted-api
+multimodal-review,Document and Image Review,multimodal,4500,700,9000,40,3500,case-driven,regional,eu-or-us,80000,hosted-api

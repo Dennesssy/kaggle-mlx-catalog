@@ -1,0 +1,10 @@
+backend_id,display_name,runtime_type,optimized_for_class,supported_hardware_class,managed_flag,latency_bias,throughput_bias,operational_complexity,cost_markup
+mlx-local,MLX Local,mlx,low-latency-edge,edge-mlx,True,1.2,0.82,1,1.0
+vllm-selfhosted,vLLM Self-Hosted,vllm,balanced,self-hosted-gpu,False,1.0,1.0,3,1.0
+tensorrt-llm,TensorRT-LLM,tensorrt,llm-throughput,self-hosted-gpu,False,0.92,1.18,4,1.03
+llama-cpp,llama.cpp,cpp,small-model-flex,all,False,1.08,0.68,2,0.97
+ollama,Ollama,ollama,team-productivity,all,False,1.12,0.72,2,1.01
+aws-managed,AWS Managed Inference,managed,managed-cloud,cloud-gpu,True,0.97,0.93,1,1.1
+azure-managed,Azure Managed Inference,managed,managed-cloud,cloud-gpu,True,0.97,0.93,1,1.1
+gcp-managed,GCP Managed Inference,managed,managed-cloud,cloud-gpu,True,0.96,0.94,1,1.09
+oci-managed,OCI Managed Inference,managed,managed-cloud,cloud-gpu,True,0.95,0.94,1,1.08

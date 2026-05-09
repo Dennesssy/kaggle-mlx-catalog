@@ -1,0 +1,4 @@
+instance_sku,display_name,instance_memory_gib,vcpus,on_demand_hourly,notes
+VM.GPU.A10.1,OCI VM.GPU.A10.1,64,15,0.84,Modeled OCI list-price proxy anchored to Oracle public pricing pages
+BM.GPU.A100-v2.8,OCI BM.GPU.A100-v2.8,1024,128,16.50,Modeled OCI A100 bare metal proxy
+BM.GPU.H100.8,OCI BM.GPU.H100.8,2048,224,28.40,Modeled OCI H100 bare metal proxy

@@ -1,0 +1,6 @@
+provider_id,provider_name,cloud_class,managed_inference_flag
+AWS,AWS,public-cloud,True
+Azure,Azure,public-cloud,True
+GCP,GCP,public-cloud,True
+OCI,OCI,public-cloud,True
+Local,Local / Apple,edge,False

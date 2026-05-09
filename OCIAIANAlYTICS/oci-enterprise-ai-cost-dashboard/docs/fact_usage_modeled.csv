@@ -1,0 +1,181 @@
+time_grain,workload_id,model_id,destination_name,provider_id,backend_id,requests,prompt_tokens,completion_tokens,estimated_concurrency,effective_token_cost,monthly_cost,adoption_phase
+2026-01-01,support-copilot,qwen3-14b,Hosted API,hosted-api,Hosted API,859950,1547910000,558967500,180,0.7,1466.21,hosted
+2026-01-01,support-copilot,qwen3-14b,GCP Recommended,GCP,vllm-selfhosted,859950,1547910000,558967500,180,1.07,2259.95,optimized
+2026-01-01,support-copilot,qwen3-14b,OCI Reference,OCI,vllm-selfhosted,859950,1547910000,558967500,180,6.44,13559.69,oci-reference
+2026-01-01,support-copilot,llama-3.2-3b-instruct,Hosted API,hosted-api,Hosted API,463049,833488200,300981850,180,0.12,137.53,hosted
+2026-01-01,support-copilot,llama-3.2-3b-instruct,GCP Recommended,GCP,tensorrt-llm,463049,833488200,300981850,180,1.18,1334.62,optimized
+2026-01-01,support-copilot,llama-3.2-3b-instruct,OCI Reference,OCI,tensorrt-llm,463049,833488200,300981850,180,6.0,6803.59,oci-reference
+2026-02-01,support-copilot,qwen3-14b,Hosted API,hosted-api,Hosted API,898492,1617285600,584019800,180,0.7,1531.93,hosted
+2026-02-01,support-copilot,qwen3-14b,GCP Recommended,GCP,vllm-selfhosted,898492,1617285600,584019800,180,1.07,2361.24,optimized
+2026-02-01,support-copilot,qwen3-14b,OCI Reference,OCI,vllm-selfhosted,898492,1617285600,584019800,180,6.44,14167.43,oci-reference
+2026-02-01,support-copilot,llama-3.2-3b-instruct,Hosted API,hosted-api,Hosted API,483803,870845400,314471950,180,0.12,143.69,hosted
+2026-02-01,support-copilot,llama-3.2-3b-instruct,GCP Recommended,GCP,tensorrt-llm,483803,870845400,314471950,180,1.18,1394.43,optimized
+2026-02-01,support-copilot,llama-3.2-3b-instruct,OCI Reference,OCI,tensorrt-llm,483803,870845400,314471950,180,6.0,7108.52,oci-reference
+2026-03-01,support-copilot,qwen3-14b,Hosted API,hosted-api,Hosted API,912600,1642680000,593190000,180,0.7,1555.98,hosted
+2026-03-01,support-copilot,qwen3-14b,GCP Recommended,GCP,vllm-selfhosted,912600,1642680000,593190000,180,1.07,2398.31,optimized
+2026-03-01,support-copilot,qwen3-14b,OCI Reference,OCI,vllm-selfhosted,912600,1642680000,593190000,180,6.44,14389.88,oci-reference
+2026-03-01,support-copilot,llama-3.2-3b-instruct,Hosted API,hosted-api,Hosted API,491399,884518200,319409350,180,0.12,145.95,hosted
+2026-03-01,support-copilot,llama-3.2-3b-instruct,GCP Recommended,GCP,tensorrt-llm,491399,884518200,319409350,180,1.18,1416.33,optimized
+2026-03-01,support-copilot,llama-3.2-3b-instruct,OCI Reference,OCI,tensorrt-llm,491399,884518200,319409350,180,6.0,7220.13,oci-reference
+2026-04-01,support-copilot,qwen3-14b,Hosted API,hosted-api,Hosted API,898492,1617285600,584019800,180,0.7,1531.93,hosted
+2026-04-01,support-copilot,qwen3-14b,GCP Recommended,GCP,vllm-selfhosted,898492,1617285600,584019800,180,1.07,2361.24,optimized
+2026-04-01,support-copilot,qwen3-14b,OCI Reference,OCI,vllm-selfhosted,898492,1617285600,584019800,180,6.44,14167.43,oci-reference
+2026-04-01,support-copilot,llama-3.2-3b-instruct,Hosted API,hosted-api,Hosted API,483803,870845400,314471950,180,0.12,143.69,hosted
+2026-04-01,support-copilot,llama-3.2-3b-instruct,GCP Recommended,GCP,tensorrt-llm,483803,870845400,314471950,180,1.18,1394.43,optimized
+2026-04-01,support-copilot,llama-3.2-3b-instruct,OCI Reference,OCI,tensorrt-llm,483803,870845400,314471950,180,6.0,7108.52,oci-reference
+2026-05-01,support-copilot,qwen3-14b,Hosted API,hosted-api,Hosted API,859950,1547910000,558967500,180,0.7,1466.21,hosted
+2026-05-01,support-copilot,qwen3-14b,GCP Recommended,GCP,vllm-selfhosted,859950,1547910000,558967500,180,1.07,2259.95,optimized
+2026-05-01,support-copilot,qwen3-14b,OCI Reference,OCI,vllm-selfhosted,859950,1547910000,558967500,180,6.44,13559.69,oci-reference
+2026-05-01,support-copilot,llama-3.2-3b-instruct,Hosted API,hosted-api,Hosted API,463049,833488200,300981850,180,0.12,137.53,hosted
+2026-05-01,support-copilot,llama-3.2-3b-instruct,GCP Recommended,GCP,tensorrt-llm,463049,833488200,300981850,180,1.18,1334.62,optimized
+2026-05-01,support-copilot,llama-3.2-3b-instruct,OCI Reference,OCI,tensorrt-llm,463049,833488200,300981850,180,6.0,6803.59,oci-reference
+2026-06-01,support-copilot,qwen3-14b,Hosted API,hosted-api,Hosted API,807300,1453140000,524745000,180,0.7,1376.45,hosted
+2026-06-01,support-copilot,qwen3-14b,GCP Recommended,GCP,vllm-selfhosted,807300,1453140000,524745000,180,1.07,2121.58,optimized
+2026-06-01,support-copilot,qwen3-14b,OCI Reference,OCI,vllm-selfhosted,807300,1453140000,524745000,180,6.44,12729.51,oci-reference
+2026-06-01,support-copilot,llama-3.2-3b-instruct,Hosted API,hosted-api,Hosted API,434699,782458200,282554350,180,0.12,129.11,hosted
+2026-06-01,support-copilot,llama-3.2-3b-instruct,GCP Recommended,GCP,tensorrt-llm,434699,782458200,282554350,180,1.18,1252.91,optimized
+2026-06-01,support-copilot,llama-3.2-3b-instruct,OCI Reference,OCI,tensorrt-llm,434699,782458200,282554350,180,6.0,6387.04,oci-reference
+2026-01-01,code-copilot,gpt-oss-20b,Hosted API,hosted-api,Hosted API,343980,894348000,171990000,90,0.93,992.38,hosted
+2026-01-01,code-copilot,gpt-oss-20b,GCP Recommended,GCP,tensorrt-llm,343980,894348000,171990000,90,0.91,968.18,optimized
+2026-01-01,code-copilot,gpt-oss-20b,OCI Reference,OCI,tensorrt-llm,343980,894348000,171990000,90,5.09,5431.41,oci-reference
+2026-01-01,code-copilot,qwen3-32b,Hosted API,hosted-api,Hosted API,185220,481572000,92610000,90,1.4,804.78,hosted
+2026-01-01,code-copilot,qwen3-32b,GCP Recommended,GCP,tensorrt-llm,185220,481572000,92610000,90,1.12,645.73,optimized
+2026-01-01,code-copilot,qwen3-32b,OCI Reference,OCI,tensorrt-llm,185220,481572000,92610000,90,5.57,3200.57,oci-reference
+2026-02-01,code-copilot,gpt-oss-20b,Hosted API,hosted-api,Hosted API,359396,934429600,179698000,90,0.93,1036.86,hosted
+2026-02-01,code-copilot,gpt-oss-20b,GCP Recommended,GCP,tensorrt-llm,359396,934429600,179698000,90,0.91,1011.57,optimized
+2026-02-01,code-copilot,gpt-oss-20b,OCI Reference,OCI,tensorrt-llm,359396,934429600,179698000,90,5.09,5674.85,oci-reference
+2026-02-01,code-copilot,qwen3-32b,Hosted API,hosted-api,Hosted API,193521,503154600,96760500,90,1.4,840.85,hosted
+2026-02-01,code-copilot,qwen3-32b,GCP Recommended,GCP,tensorrt-llm,193521,503154600,96760500,90,1.12,674.67,optimized
+2026-02-01,code-copilot,qwen3-32b,OCI Reference,OCI,tensorrt-llm,193521,503154600,96760500,90,5.57,3344.01,oci-reference
+2026-03-01,code-copilot,gpt-oss-20b,Hosted API,hosted-api,Hosted API,365040,949104000,182520000,90,0.93,1053.14,hosted
+2026-03-01,code-copilot,gpt-oss-20b,GCP Recommended,GCP,tensorrt-llm,365040,949104000,182520000,90,0.91,1027.45,optimized
+2026-03-01,code-copilot,gpt-oss-20b,OCI Reference,OCI,tensorrt-llm,365040,949104000,182520000,90,5.09,5763.95,oci-reference
+2026-03-01,code-copilot,qwen3-32b,Hosted API,hosted-api,Hosted API,196560,511056000,98280000,90,1.4,854.05,hosted
+2026-03-01,code-copilot,qwen3-32b,GCP Recommended,GCP,tensorrt-llm,196560,511056000,98280000,90,1.12,685.26,optimized
+2026-03-01,code-copilot,qwen3-32b,OCI Reference,OCI,tensorrt-llm,196560,511056000,98280000,90,5.57,3396.52,oci-reference
+2026-04-01,code-copilot,gpt-oss-20b,Hosted API,hosted-api,Hosted API,359396,934429600,179698000,90,0.93,1036.86,hosted
+2026-04-01,code-copilot,gpt-oss-20b,GCP Recommended,GCP,tensorrt-llm,359396,934429600,179698000,90,0.91,1011.57,optimized
+2026-04-01,code-copilot,gpt-oss-20b,OCI Reference,OCI,tensorrt-llm,359396,934429600,179698000,90,5.09,5674.85,oci-reference
+2026-04-01,code-copilot,qwen3-32b,Hosted API,hosted-api,Hosted API,193521,503154600,96760500,90,1.4,840.85,hosted
+2026-04-01,code-copilot,qwen3-32b,GCP Recommended,GCP,tensorrt-llm,193521,503154600,96760500,90,1.12,674.67,optimized
+2026-04-01,code-copilot,qwen3-32b,OCI Reference,OCI,tensorrt-llm,193521,503154600,96760500,90,5.57,3344.01,oci-reference
+2026-05-01,code-copilot,gpt-oss-20b,Hosted API,hosted-api,Hosted API,343980,894348000,171990000,90,0.93,992.38,hosted
+2026-05-01,code-copilot,gpt-oss-20b,GCP Recommended,GCP,tensorrt-llm,343980,894348000,171990000,90,0.91,968.18,optimized
+2026-05-01,code-copilot,gpt-oss-20b,OCI Reference,OCI,tensorrt-llm,343980,894348000,171990000,90,5.09,5431.41,oci-reference
+2026-05-01,code-copilot,qwen3-32b,Hosted API,hosted-api,Hosted API,185220,481572000,92610000,90,1.4,804.78,hosted
+2026-05-01,code-copilot,qwen3-32b,GCP Recommended,GCP,tensorrt-llm,185220,481572000,92610000,90,1.12,645.73,optimized
+2026-05-01,code-copilot,qwen3-32b,OCI Reference,OCI,tensorrt-llm,185220,481572000,92610000,90,5.57,3200.57,oci-reference
+2026-06-01,code-copilot,gpt-oss-20b,Hosted API,hosted-api,Hosted API,322920,839592000,161460000,90,0.93,931.62,hosted
+2026-06-01,code-copilot,gpt-oss-20b,GCP Recommended,GCP,tensorrt-llm,322920,839592000,161460000,90,0.91,908.9,optimized
+2026-06-01,code-copilot,gpt-oss-20b,OCI Reference,OCI,tensorrt-llm,322920,839592000,161460000,90,5.09,5098.88,oci-reference
+2026-06-01,code-copilot,qwen3-32b,Hosted API,hosted-api,Hosted API,173880,452088000,86940000,90,1.4,755.51,hosted
+2026-06-01,code-copilot,qwen3-32b,GCP Recommended,GCP,tensorrt-llm,173880,452088000,86940000,90,1.12,606.19,optimized
+2026-06-01,code-copilot,qwen3-32b,OCI Reference,OCI,tensorrt-llm,173880,452088000,86940000,90,5.57,3004.61,oci-reference
+2026-01-01,batch-summarization,mistral-small-24b,Hosted API,hosted-api,Hosted API,2293200,13759200000,2063880000,32,1.04,16456.0,hosted
+2026-01-01,batch-summarization,mistral-small-24b,GCP Recommended,GCP,tensorrt-llm,2293200,13759200000,2063880000,32,1.06,16797.37,optimized
+2026-01-01,batch-summarization,mistral-small-24b,OCI Reference,OCI,tensorrt-llm,2293200,13759200000,2063880000,32,19.0,300645.55,oci-reference
+2026-01-01,batch-summarization,llama-3.3-70b,Hosted API,hosted-api,Hosted API,1234800,7408800000,1111320000,32,3.11,26523.5,hosted
+2026-01-01,batch-summarization,llama-3.3-70b,GCP Recommended,GCP,tensorrt-llm,1234800,7408800000,1111320000,32,8.42,71778.86,optimized
+2026-01-01,batch-summarization,llama-3.3-70b,OCI Reference,OCI,tensorrt-llm,1234800,7408800000,1111320000,32,42.51,362209.63,oci-reference
+2026-02-01,batch-summarization,mistral-small-24b,Hosted API,hosted-api,Hosted API,2395979,14375874000,2156381100,32,1.04,17193.55,hosted
+2026-02-01,batch-summarization,mistral-small-24b,GCP Recommended,GCP,tensorrt-llm,2395979,14375874000,2156381100,32,1.06,17550.21,optimized
+2026-02-01,batch-summarization,mistral-small-24b,OCI Reference,OCI,tensorrt-llm,2395979,14375874000,2156381100,32,19.0,314120.31,oci-reference
+2026-02-01,batch-summarization,llama-3.3-70b,Hosted API,hosted-api,Hosted API,1290143,7740858000,1161128700,32,3.11,27712.27,hosted
+2026-02-01,batch-summarization,llama-3.3-70b,GCP Recommended,GCP,tensorrt-llm,1290143,7740858000,1161128700,32,8.42,74995.95,optimized
+2026-02-01,batch-summarization,llama-3.3-70b,OCI Reference,OCI,tensorrt-llm,1290143,7740858000,1161128700,32,42.51,378443.66,oci-reference
+2026-03-01,batch-summarization,mistral-small-24b,Hosted API,hosted-api,Hosted API,2433600,14601600000,2190240000,32,1.04,17463.51,hosted
+2026-03-01,batch-summarization,mistral-small-24b,GCP Recommended,GCP,tensorrt-llm,2433600,14601600000,2190240000,32,1.06,17825.78,optimized
+2026-03-01,batch-summarization,mistral-small-24b,OCI Reference,OCI,tensorrt-llm,2433600,14601600000,2190240000,32,19.0,319052.42,oci-reference
+2026-03-01,batch-summarization,llama-3.3-70b,Hosted API,hosted-api,Hosted API,1310400,7862400000,1179360000,32,3.11,28147.39,hosted
+2026-03-01,batch-summarization,llama-3.3-70b,GCP Recommended,GCP,tensorrt-llm,1310400,7862400000,1179360000,32,8.42,76173.49,optimized
+2026-03-01,batch-summarization,llama-3.3-70b,OCI Reference,OCI,tensorrt-llm,1310400,7862400000,1179360000,32,42.51,384385.73,oci-reference
+2026-04-01,batch-summarization,mistral-small-24b,Hosted API,hosted-api,Hosted API,2395979,14375874000,2156381100,32,1.04,17193.55,hosted
+2026-04-01,batch-summarization,mistral-small-24b,GCP Recommended,GCP,tensorrt-llm,2395979,14375874000,2156381100,32,1.06,17550.21,optimized
+2026-04-01,batch-summarization,mistral-small-24b,OCI Reference,OCI,tensorrt-llm,2395979,14375874000,2156381100,32,19.0,314120.31,oci-reference
+2026-04-01,batch-summarization,llama-3.3-70b,Hosted API,hosted-api,Hosted API,1290143,7740858000,1161128700,32,3.11,27712.27,hosted
+2026-04-01,batch-summarization,llama-3.3-70b,GCP Recommended,GCP,tensorrt-llm,1290143,7740858000,1161128700,32,8.42,74995.95,optimized
+2026-04-01,batch-summarization,llama-3.3-70b,OCI Reference,OCI,tensorrt-llm,1290143,7740858000,1161128700,32,42.51,378443.66,oci-reference
+2026-05-01,batch-summarization,mistral-small-24b,Hosted API,hosted-api,Hosted API,2293200,13759200000,2063880000,32,1.04,16456.0,hosted
+2026-05-01,batch-summarization,mistral-small-24b,GCP Recommended,GCP,tensorrt-llm,2293200,13759200000,2063880000,32,1.06,16797.37,optimized
+2026-05-01,batch-summarization,mistral-small-24b,OCI Reference,OCI,tensorrt-llm,2293200,13759200000,2063880000,32,19.0,300645.55,oci-reference
+2026-05-01,batch-summarization,llama-3.3-70b,Hosted API,hosted-api,Hosted API,1234800,7408800000,1111320000,32,3.11,26523.5,hosted
+2026-05-01,batch-summarization,llama-3.3-70b,GCP Recommended,GCP,tensorrt-llm,1234800,7408800000,1111320000,32,8.42,71778.86,optimized
+2026-05-01,batch-summarization,llama-3.3-70b,OCI Reference,OCI,tensorrt-llm,1234800,7408800000,1111320000,32,42.51,362209.63,oci-reference
+2026-06-01,batch-summarization,mistral-small-24b,Hosted API,hosted-api,Hosted API,2152800,12916800000,1937520000,32,1.04,15448.49,hosted
+2026-06-01,batch-summarization,mistral-small-24b,GCP Recommended,GCP,tensorrt-llm,2152800,12916800000,1937520000,32,1.06,15768.96,optimized
+2026-06-01,batch-summarization,mistral-small-24b,OCI Reference,OCI,tensorrt-llm,2152800,12916800000,1937520000,32,19.0,282238.68,oci-reference
+2026-06-01,batch-summarization,llama-3.3-70b,Hosted API,hosted-api,Hosted API,1159200,6955200000,1043280000,32,3.11,24899.62,hosted
+2026-06-01,batch-summarization,llama-3.3-70b,GCP Recommended,GCP,tensorrt-llm,1159200,6955200000,1043280000,32,8.42,67384.24,optimized
+2026-06-01,batch-summarization,llama-3.3-70b,OCI Reference,OCI,tensorrt-llm,1159200,6955200000,1043280000,32,42.51,340033.53,oci-reference
+2026-01-01,voice-agent,qwen3-1.7b,Hosted API,hosted-api,Hosted API,4204200,5045040000,756756000,320,0.09,524.68,hosted
+2026-01-01,voice-agent,qwen3-1.7b,GCP Recommended,GCP,vllm-selfhosted,4204200,5045040000,756756000,320,0.38,2181.83,optimized
+2026-01-01,voice-agent,qwen3-1.7b,OCI Reference,OCI,tensorrt-llm,4204200,5045040000,756756000,320,5.26,30516.01,oci-reference
+2026-01-01,voice-agent,llama-3.2-3b-instruct,Hosted API,hosted-api,Hosted API,2263800,2716560000,407484000,320,0.11,345.0,hosted
+2026-01-01,voice-agent,llama-3.2-3b-instruct,GCP Recommended,GCP,tensorrt-llm,2263800,2716560000,407484000,320,0.52,1637.16,optimized
+2026-01-01,voice-agent,llama-3.2-3b-instruct,OCI Reference,OCI,tensorrt-llm,2263800,2716560000,407484000,320,7.93,24782.48,oci-reference
+2026-02-01,voice-agent,qwen3-1.7b,Hosted API,hosted-api,Hosted API,4392629,5271154800,790673220,320,0.09,548.2,hosted
+2026-02-01,voice-agent,qwen3-1.7b,GCP Recommended,GCP,vllm-selfhosted,4392629,5271154800,790673220,320,0.38,2279.62,optimized
+2026-02-01,voice-agent,qwen3-1.7b,OCI Reference,OCI,tensorrt-llm,4392629,5271154800,790673220,320,5.26,31883.72,oci-reference
+2026-02-01,voice-agent,llama-3.2-3b-instruct,Hosted API,hosted-api,Hosted API,2365262,2838314400,425747160,320,0.11,360.47,hosted
+2026-02-01,voice-agent,llama-3.2-3b-instruct,GCP Recommended,GCP,tensorrt-llm,2365262,2838314400,425747160,320,0.52,1710.54,optimized
+2026-02-01,voice-agent,llama-3.2-3b-instruct,OCI Reference,OCI,tensorrt-llm,2365262,2838314400,425747160,320,7.93,25893.22,oci-reference
+2026-03-01,voice-agent,qwen3-1.7b,Hosted API,hosted-api,Hosted API,4461600,5353920000,803088000,320,0.09,556.81,hosted
+2026-03-01,voice-agent,qwen3-1.7b,GCP Recommended,GCP,vllm-selfhosted,4461600,5353920000,803088000,320,0.38,2315.41,optimized
+2026-03-01,voice-agent,qwen3-1.7b,OCI Reference,OCI,tensorrt-llm,4461600,5353920000,803088000,320,5.26,32384.33,oci-reference
+2026-03-01,voice-agent,llama-3.2-3b-instruct,Hosted API,hosted-api,Hosted API,2402400,2882880000,432432000,320,0.11,366.13,hosted
+2026-03-01,voice-agent,llama-3.2-3b-instruct,GCP Recommended,GCP,tensorrt-llm,2402400,2882880000,432432000,320,0.52,1737.39,optimized
+2026-03-01,voice-agent,llama-3.2-3b-instruct,OCI Reference,OCI,tensorrt-llm,2402400,2882880000,432432000,320,7.93,26299.78,oci-reference
+2026-04-01,voice-agent,qwen3-1.7b,Hosted API,hosted-api,Hosted API,4392629,5271154800,790673220,320,0.09,548.2,hosted
+2026-04-01,voice-agent,qwen3-1.7b,GCP Recommended,GCP,vllm-selfhosted,4392629,5271154800,790673220,320,0.38,2279.62,optimized
+2026-04-01,voice-agent,qwen3-1.7b,OCI Reference,OCI,tensorrt-llm,4392629,5271154800,790673220,320,5.26,31883.72,oci-reference
+2026-04-01,voice-agent,llama-3.2-3b-instruct,Hosted API,hosted-api,Hosted API,2365262,2838314400,425747160,320,0.11,360.47,hosted
+2026-04-01,voice-agent,llama-3.2-3b-instruct,GCP Recommended,GCP,tensorrt-llm,2365262,2838314400,425747160,320,0.52,1710.54,optimized
+2026-04-01,voice-agent,llama-3.2-3b-instruct,OCI Reference,OCI,tensorrt-llm,2365262,2838314400,425747160,320,7.93,25893.22,oci-reference
+2026-05-01,voice-agent,qwen3-1.7b,Hosted API,hosted-api,Hosted API,4204200,5045040000,756756000,320,0.09,524.68,hosted
+2026-05-01,voice-agent,qwen3-1.7b,GCP Recommended,GCP,vllm-selfhosted,4204200,5045040000,756756000,320,0.38,2181.83,optimized
+2026-05-01,voice-agent,qwen3-1.7b,OCI Reference,OCI,tensorrt-llm,4204200,5045040000,756756000,320,5.26,30516.01,oci-reference
+2026-05-01,voice-agent,llama-3.2-3b-instruct,Hosted API,hosted-api,Hosted API,2263800,2716560000,407484000,320,0.11,345.0,hosted
+2026-05-01,voice-agent,llama-3.2-3b-instruct,GCP Recommended,GCP,tensorrt-llm,2263800,2716560000,407484000,320,0.52,1637.16,optimized
+2026-05-01,voice-agent,llama-3.2-3b-instruct,OCI Reference,OCI,tensorrt-llm,2263800,2716560000,407484000,320,7.93,24782.48,oci-reference
+2026-06-01,voice-agent,qwen3-1.7b,Hosted API,hosted-api,Hosted API,3946800,4736160000,710424000,320,0.09,492.56,hosted
+2026-06-01,voice-agent,qwen3-1.7b,GCP Recommended,GCP,vllm-selfhosted,3946800,4736160000,710424000,320,0.38,2048.25,optimized
+2026-06-01,voice-agent,qwen3-1.7b,OCI Reference,OCI,tensorrt-llm,3946800,4736160000,710424000,320,5.26,28647.68,oci-reference
+2026-06-01,voice-agent,llama-3.2-3b-instruct,Hosted API,hosted-api,Hosted API,2125200,2550240000,382536000,320,0.11,323.88,hosted
+2026-06-01,voice-agent,llama-3.2-3b-instruct,GCP Recommended,GCP,tensorrt-llm,2125200,2550240000,382536000,320,0.52,1536.93,optimized
+2026-06-01,voice-agent,llama-3.2-3b-instruct,OCI Reference,OCI,tensorrt-llm,2125200,2550240000,382536000,320,7.93,23265.19,oci-reference
+2026-01-01,multimodal-review,gemma-3-12b,Hosted API,hosted-api,Hosted API,171990,773955000,120393000,40,0.51,456.63,hosted
+2026-01-01,multimodal-review,gemma-3-12b,GCP Recommended,GCP,tensorrt-llm,171990,773955000,120393000,40,3.74,3342.17,optimized
+2026-01-01,multimodal-review,gemma-3-12b,OCI Reference,OCI,tensorrt-llm,171990,773955000,120393000,40,18.71,16732.07,oci-reference
+2026-01-01,multimodal-review,gemma-3-27b,Hosted API,hosted-api,Hosted API,92610,416745000,64827000,40,1.08,519.08,hosted
+2026-01-01,multimodal-review,gemma-3-27b,GCP Recommended,GCP,tensorrt-llm,92610,416745000,64827000,40,1.33,641.57,optimized
+2026-01-01,multimodal-review,gemma-3-27b,OCI Reference,OCI,tensorrt-llm,92610,416745000,64827000,40,6.28,3025.32,oci-reference
+2026-02-01,multimodal-review,gemma-3-12b,Hosted API,hosted-api,Hosted API,179698,808641000,125788600,40,0.51,477.1,hosted
+2026-02-01,multimodal-review,gemma-3-12b,GCP Recommended,GCP,tensorrt-llm,179698,808641000,125788600,40,3.74,3491.97,optimized
+2026-02-01,multimodal-review,gemma-3-12b,OCI Reference,OCI,tensorrt-llm,179698,808641000,125788600,40,18.71,17481.99,oci-reference
+2026-02-01,multimodal-review,gemma-3-27b,Hosted API,hosted-api,Hosted API,96760,435420000,67732000,40,1.08,542.34,hosted
+2026-02-01,multimodal-review,gemma-3-27b,GCP Recommended,GCP,tensorrt-llm,96760,435420000,67732000,40,1.33,670.32,optimized
+2026-02-01,multimodal-review,gemma-3-27b,OCI Reference,OCI,tensorrt-llm,96760,435420000,67732000,40,6.28,3160.91,oci-reference
+2026-03-01,multimodal-review,gemma-3-12b,Hosted API,hosted-api,Hosted API,182520,821340000,127764000,40,0.51,484.59,hosted
+2026-03-01,multimodal-review,gemma-3-12b,GCP Recommended,GCP,tensorrt-llm,182520,821340000,127764000,40,3.74,3546.8,optimized
+2026-03-01,multimodal-review,gemma-3-12b,OCI Reference,OCI,tensorrt-llm,182520,821340000,127764000,40,18.71,17756.49,oci-reference
+2026-03-01,multimodal-review,gemma-3-27b,Hosted API,hosted-api,Hosted API,98280,442260000,68796000,40,1.08,550.86,hosted
+2026-03-01,multimodal-review,gemma-3-27b,GCP Recommended,GCP,tensorrt-llm,98280,442260000,68796000,40,1.33,680.85,optimized
+2026-03-01,multimodal-review,gemma-3-27b,OCI Reference,OCI,tensorrt-llm,98280,442260000,68796000,40,6.28,3210.54,oci-reference
+2026-04-01,multimodal-review,gemma-3-12b,Hosted API,hosted-api,Hosted API,179698,808641000,125788600,40,0.51,477.1,hosted
+2026-04-01,multimodal-review,gemma-3-12b,GCP Recommended,GCP,tensorrt-llm,179698,808641000,125788600,40,3.74,3491.97,optimized
+2026-04-01,multimodal-review,gemma-3-12b,OCI Reference,OCI,tensorrt-llm,179698,808641000,125788600,40,18.71,17481.99,oci-reference
+2026-04-01,multimodal-review,gemma-3-27b,Hosted API,hosted-api,Hosted API,96760,435420000,67732000,40,1.08,542.34,hosted
+2026-04-01,multimodal-review,gemma-3-27b,GCP Recommended,GCP,tensorrt-llm,96760,435420000,67732000,40,1.33,670.32,optimized
+2026-04-01,multimodal-review,gemma-3-27b,OCI Reference,OCI,tensorrt-llm,96760,435420000,67732000,40,6.28,3160.91,oci-reference
+2026-05-01,multimodal-review,gemma-3-12b,Hosted API,hosted-api,Hosted API,171990,773955000,120393000,40,0.51,456.63,hosted
+2026-05-01,multimodal-review,gemma-3-12b,GCP Recommended,GCP,tensorrt-llm,171990,773955000,120393000,40,3.74,3342.17,optimized
+2026-05-01,multimodal-review,gemma-3-12b,OCI Reference,OCI,tensorrt-llm,171990,773955000,120393000,40,18.71,16732.07,oci-reference
+2026-05-01,multimodal-review,gemma-3-27b,Hosted API,hosted-api,Hosted API,92610,416745000,64827000,40,1.08,519.08,hosted
+2026-05-01,multimodal-review,gemma-3-27b,GCP Recommended,GCP,tensorrt-llm,92610,416745000,64827000,40,1.33,641.57,optimized
+2026-05-01,multimodal-review,gemma-3-27b,OCI Reference,OCI,tensorrt-llm,92610,416745000,64827000,40,6.28,3025.32,oci-reference
+2026-06-01,multimodal-review,gemma-3-12b,Hosted API,hosted-api,Hosted API,161460,726570000,113022000,40,0.51,428.68,hosted
+2026-06-01,multimodal-review,gemma-3-12b,GCP Recommended,GCP,tensorrt-llm,161460,726570000,113022000,40,3.74,3137.55,optimized
+2026-06-01,multimodal-review,gemma-3-12b,OCI Reference,OCI,tensorrt-llm,161460,726570000,113022000,40,18.71,15707.66,oci-reference
+2026-06-01,multimodal-review,gemma-3-27b,Hosted API,hosted-api,Hosted API,86940,391230000,60858000,40,1.08,487.3,hosted
+2026-06-01,multimodal-review,gemma-3-27b,GCP Recommended,GCP,tensorrt-llm,86940,391230000,60858000,40,1.33,602.29,optimized
+2026-06-01,multimodal-review,gemma-3-27b,OCI Reference,OCI,tensorrt-llm,86940,391230000,60858000,40,6.28,2840.09,oci-reference
