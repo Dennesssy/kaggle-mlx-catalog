@@ -1,6 +1,36 @@
-mlx-models-dataset/mlx_community_models.json
-mlx_community_models.json
-*.log
-.DS_Store
+# Python
 __pycache__/
 *.pyc
+*.log
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Swift / Xcode
+*.swiftpm
+.build/
+*.xcodeproj/
+DerivedData/
+
+# Node
+node_modules/
+package-lock.json
+
+# Temp / scratch
+scraper_tmp/
+*.tmp
+*.bak
+
+# IDE
+.idea/
+.vscode/
+
+# Secrets (never commit)
+*.env
+*.pem
+*.key
+
+# User-level Claude settings (per-user, not per-repo)
+.claude/settings.local.json
