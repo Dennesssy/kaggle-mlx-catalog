@@ -16,9 +16,10 @@ import urllib.request
 import urllib.error
 from datetime import datetime, timezone
 
-DATASET_DIR = os.path.expanduser("~/Kaggle/mlx-models-dataset")
+SCRIPT_DIR  = os.path.dirname(os.path.abspath(__file__))
+DATASET_DIR = os.path.join(SCRIPT_DIR, "mlx-models-dataset")
 OUTPUT_FILE = os.path.join(DATASET_DIR, "mlx_community_models.json")
-LOG_FILE    = os.path.expanduser("~/Kaggle/mlx_catalog_update.log")
+LOG_FILE    = os.path.join(SCRIPT_DIR, "mlx_catalog_update.log")
 
 HF_API      = "https://huggingface.co/api/models"
 AUTHOR      = "mlx-community"
@@ -35,14 +36,16 @@ def log(msg):
 
 def fetch_all_models():
     models = []
-    page = 0
+    page = 1
+    url = f"{HF_API}?author={AUTHOR}&limit={PAGE_SIZE}&full=true&sort=lastModified&direction=-1"
+
     while True:
-        url = f"{HF_API}?author={AUTHOR}&limit={PAGE_SIZE}&skip={page * PAGE_SIZE}&full=true&sort=lastModified&direction=-1"
-        log(f"Fetching page {page + 1} (skip={page * PAGE_SIZE})...")
+        log(f"Fetching page {page} ({len(models)} so far)...")
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "mlx-catalog-updater/1.0"})
             with urllib.request.urlopen(req, timeout=30) as r:
                 batch = json.loads(r.read())
+                link_header = r.headers.get("Link", "")
         except urllib.error.HTTPError as e:
             log(f"HTTP error {e.code}: {e.reason}")
             sys.exit(1)
@@ -50,36 +53,46 @@ def fetch_all_models():
             log(f"Fetch error: {e}")
             sys.exit(1)
 
-        if not batch:
-            break
         models.extend(batch)
-        log(f"  Got {len(batch)} models (total so far: {len(models)})")
+        log(f"  Got {len(batch)} (total: {len(models)})")
+
         if len(batch) < PAGE_SIZE:
             break
+
+        next_url = None
+        for part in link_header.split(","):
+            if 'rel="next"' in part:
+                next_url = part.split(";")[0].strip().strip("<>")
+                break
+
+        if not next_url:
+            break
+
+        url = next_url
         page += 1
-        time.sleep(0.5)  # be polite to HF API
+        time.sleep(0.5)
 
     return models
 
 
 def push_to_kaggle():
-    result = subprocess.run(
-        ["kaggle", "datasets", "version",
-         "-p", DATASET_DIR,
-         "-m", f"Auto-update {datetime.now(timezone.utc).strftime('%Y-%m-%d')}"],
-        capture_output=True, text=True
-    )
-    if result.returncode == 0:
-        log(f"Kaggle push succeeded: {result.stdout.strip()}")
-    else:
-        log(f"Kaggle push failed: {result.stderr.strip()}")
-        sys.exit(1)
+    date_str = datetime.now(timezone.utc).strftime('%Y-%m-%d')
+    for cmd in [
+        ["kaggle", "datasets", "version", "-p", DATASET_DIR, "-m", f"Auto-update {date_str}"],
+        ["kaggle", "datasets", "create", "-p", DATASET_DIR],
+    ]:
+        result = subprocess.run(cmd, capture_output=True, text=True)
+        out = (result.stdout + result.stderr).strip()
+        if result.returncode == 0:
+            log(f"Kaggle push succeeded ({cmd[2]}): {out}")
+            return
+        log(f"Kaggle {cmd[2]} failed (rc={result.returncode}): {out}")
+    sys.exit(1)
 
 
 def main():
     log("=== MLX Catalog Update Started ===")
 
-    # Load existing to compare
     existing_count = 0
     if os.path.exists(OUTPUT_FILE):
         with open(OUTPUT_FILE) as f:
@@ -94,6 +107,7 @@ def main():
         log("No models returned — aborting to avoid overwriting good data")
         sys.exit(1)
 
+    os.makedirs(DATASET_DIR, exist_ok=True)
     with open(OUTPUT_FILE, "w") as f:
         json.dump(models, f, indent=2, default=str)
     log(f"Saved to {OUTPUT_FILE}")
