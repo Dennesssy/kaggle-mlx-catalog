@@ -18,7 +18,6 @@ from datetime import datetime, timezone
 
 DATASET_DIR = os.path.expanduser("~/Kaggle/mlx-models-dataset")
 OUTPUT_FILE = os.path.join(DATASET_DIR, "mlx_community_models.json")
-ROOT_COPY   = os.path.expanduser("~/Kaggle/mlx_community_models.json")
 LOG_FILE    = os.path.expanduser("~/Kaggle/mlx_catalog_update.log")
 
 HF_API      = "https://huggingface.co/api/models"
@@ -98,11 +97,6 @@ def main():
     with open(OUTPUT_FILE, "w") as f:
         json.dump(models, f, indent=2, default=str)
     log(f"Saved to {OUTPUT_FILE}")
-
-    # Keep root copy in sync
-    with open(ROOT_COPY, "w") as f:
-        json.dump(models, f, indent=2, default=str)
-    log(f"Synced root copy {ROOT_COPY}")
 
     delta = len(models) - existing_count
     log(f"Delta: {'+' if delta >= 0 else ''}{delta} models")
